@@ -1,6 +1,6 @@
 # Household cookbook
 
-This public repository syncs with [Recipe Keeper](https://git.int.pprbry.net/pepper/recipe-keeper). Edit on the main branch in Forgejo, or clone the repository and open the recipes folder in Obsidian.
+This public repository syncs with [Recipe Keeper](https://git.int.pprbry.net/pepper-recipes/recipe-keeper). Edit on the main branch in Forgejo, or clone the repository and open the recipes folder in Obsidian.
 
 ## Add a dish
 
@@ -26,4 +26,4 @@ Keep photos beside the note and use a link like `![Recipe photo](lemon.jpg)` abo
 
 ## Sync
 
-Push changes to main. Once configured, Recipe Keeper checks for changes automatically and has a manual sync button. It can also commit recipes saved in Home Assistant. Avoid simultaneous changes to the same file. If sync stops for a conflict, compare both versions and put an agreed copy on both sides before retrying. See the [setup guide](https://git.int.pprbry.net/pepper/recipe-keeper/src/branch/main/recipe_keeper/DOCS.md) for details.
+Push changes to main. Once configured, Recipe Keeper checks for changes automatically and has a manual sync button. It can also commit recipes saved in Home Assistant. Avoid simultaneous changes to the same file. If sync stops for a conflict, compare both versions and put an agreed copy on both sides before retrying. See the [setup guide](https://git.int.pprbry.net/pepper-recipes/recipe-keeper/src/branch/main/recipe_keeper/DOCS.md) for details.
