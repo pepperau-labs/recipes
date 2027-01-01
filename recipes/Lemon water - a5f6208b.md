@@ -14,4 +14,4 @@ Servings: 4
 
 ## Notes
 
-Serve chilled.
+Serve chilled with ice and a sprig of mint.
