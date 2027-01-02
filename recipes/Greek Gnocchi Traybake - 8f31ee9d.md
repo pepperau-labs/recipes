@@ -11,7 +11,7 @@ Servings: 6
 - 3 tablespoon olive oil
 - 2 teaspoon dried oregano
 - 1 1/2 tablespoon harissa
-- 1 x 400 gram can cooked puy lentils
+- 1 can cooked puy lentils (400 g each)
 - 400 gram cherry tomatoes
 - 1 red pepper
 - 1 aubergine

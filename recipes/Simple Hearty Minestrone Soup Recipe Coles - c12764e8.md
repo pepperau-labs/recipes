@@ -6,19 +6,19 @@ Source: https://www.coles.com.au/recipes-inspiration/recipes/best-ever-minestron
 
 ## Ingredients
 
-- , 1 tbs olive oil
-- , 1 brown onion, finely chopped
-- , 1 carrot, peeled, finely chopped
-- , 1 celery stick, finely chopped
-- , 1 zucchini, finely chopped
-- , 2 garlic cloves, crushed
-- , 400g can diced tomatoes
-- , 4 cups (1L) salt-reduced chicken/veggie stock
-- , 1 tbs tomato paste
-- , 400g can borlotti beans, rinsed, drained
-- , 1/2 cup (65g) small pasta shells
-- , 60g pkt Coles Australian Baby Spinach, finely shredded
-- , 1/3 cup (90g) basil pesto
+- 1 tbs olive oil
+- 1 brown onion, finely chopped
+- 1 carrot, peeled, finely chopped
+- 1 celery stick, finely chopped
+- 1 zucchini, finely chopped
+- 2 garlic cloves, crushed
+- 400g can diced tomatoes
+- 4 cups (1L) salt-reduced chicken/veggie stock
+- 1 tbs tomato paste
+- 400g can borlotti beans, rinsed, drained
+- 1/2 cup (65g) small pasta shells
+- 60g pkt Coles Australian Baby Spinach, finely shredded
+- 1/3 cup (90g) basil pesto
 
 ## Instructions
 

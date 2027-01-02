@@ -23,8 +23,7 @@ Servings: 4
 7. When it comes together and has a slightly dimpled surface wrap it in cling film and rest for 10 minutes. After 10 minutes knead for a further 3 - 4 minutes until you have a nice smooth dough ball. The double rest is key!<img src="/api/media/recipes/6932bef9-e1b2-4224-8dfc-6db1085a0780/assets/web17-jpg.jpg" height="100%" width="100%"/>
 8. Wrap tightly and rest for at least 30 mins but I prefer an hour.
 9. If you don't want to make a mess then blitz the eggs and flour in a food processor, it's how I often do it! Pulse until the eggs are really evenly distributed then take the blade out, squeeze into a ball and bring out onto the bench to knead.
-10. Rolling
-11. Please check out my rolling guide in images above, it's easier to see in photos.
+10. Rolling: Please check out my rolling guide in images above, it's easier to see in photos.
 
 ## Notes
 

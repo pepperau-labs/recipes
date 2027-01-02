@@ -11,7 +11,7 @@ Servings: 3
 - 1 1/2 tablespoon tomato paste
 - 1 tablespoon harissa
 - 1/2 tablespoon smoked paprika
-- 2 x 400 gram cans cooked butter beans
+- 2 cans cooked butter beans (400 g each)
 - 1 tablespoon vegan cream cheese
 - 2 slices sourdough
 - handful fresh parsley

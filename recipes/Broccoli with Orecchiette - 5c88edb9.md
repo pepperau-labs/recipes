@@ -4,21 +4,21 @@
 
 ## Ingredients
 
-- , 100ml olive oil
-- , 6 garlic cloves, peeled, 5 finely sliced and 1 crushed
-- , 2 salted anchovies, roughly chopped
-- , 2 heads broccoli, broken into 2cm florets (save the stalks for another use), 500g net weight
-- , 1 lemon, zest finely grated, to get 2 tsp, then juiced, to get 1 tbsp
-- , Salt and black pepper
-- , 500ml vegetable stock
-- , 100ml white wine
-- , 30g unsalted butter
-- , 250g dried orecchiette
-- , 30g parmesan, finely grated
-- , 20g basil leaves, finely chopped
-- , 20g parsley, finely chopped
-- , 25g rocket, finely chopped
-- , ½ tsp aleppo chilli (or ¼ tsp flaked chilli)
+- 100ml olive oil
+- 6 garlic cloves, peeled, 5 finely sliced and 1 crushed
+- 2 salted anchovies, roughly chopped
+- 2 heads broccoli, broken into 2cm florets (save the stalks for another use), 500g net weight
+- 1 lemon, zest finely grated, to get 2 tsp, then juiced, to get 1 tbsp
+- Salt and black pepper
+- 500ml vegetable stock
+- 100ml white wine
+- 30g unsalted butter
+- 250g dried orecchiette
+- 30g parmesan, finely grated
+- 20g basil leaves, finely chopped
+- 20g parsley, finely chopped
+- 25g rocket, finely chopped
+- ½ tsp aleppo chilli (or ¼ tsp flaked chilli)
 
 ## Instructions
 

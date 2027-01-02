@@ -8,7 +8,7 @@ Servings: 3
 
 - 1 shallot
 - 1 garlic clove
-- 1 400 gram can cooked white beans
+- 1 can cooked white beans (400 g each)
 - 1 teaspoon miso paste
 - 1 tablespoon tahini
 - extra virgin olive oil
