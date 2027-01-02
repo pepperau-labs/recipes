@@ -42,13 +42,12 @@ Servings: 4
 4. Measure out a heaped tablespoon and roll lightly to form a ball. Repeat with remaining mixture. (Note 5)
 5. Heat 1 1/2 tbsp olive oil in a large non stick fry pan over medium high heat. Add the meatballs and brown all over - about 3 - 4 minutes.
 6. When they are browned but NOT cooked through, carefully transfer them onto a plate.
-7. Cooking & Sauce:
-8. Heat 1 tbsp of olive oil into the fry pan.
-9. Add the onion and garlic and sauté for 2 to 3 minutes until translucent. Add the remaining Sauce ingredients. Bring to a simmer, then turn down to medium low so it bubbles gently rather than splattering everywhere.
-10. Carefully transfer the meatballs and any juices that have pooled on the plate into the Sauce.
-11. Cook the meatballs for 8 - 10 minutes, turning and stirring occasionally. Adjust Sauce salt and pepper to taste.
-12. While the meatballs are cooking, cook your pasta of choice.
-13. Serve the meatballs on pasta, garnished with extra parmesan and parsley if using.
+7. Cooking & Sauce: Heat 1 tbsp of olive oil into the fry pan.
+8. Add the onion and garlic and sauté for 2 to 3 minutes until translucent. Add the remaining Sauce ingredients. Bring to a simmer, then turn down to medium low so it bubbles gently rather than splattering everywhere.
+9. Carefully transfer the meatballs and any juices that have pooled on the plate into the Sauce.
+10. Cook the meatballs for 8 - 10 minutes, turning and stirring occasionally. Adjust Sauce salt and pepper to taste.
+11. While the meatballs are cooking, cook your pasta of choice.
+12. Serve the meatballs on pasta, garnished with extra parmesan and parsley if using.
 
 ## Notes
 

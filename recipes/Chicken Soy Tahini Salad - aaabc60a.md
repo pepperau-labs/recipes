@@ -4,7 +4,7 @@
 
 ## Ingredients
 
-- , 1 Cup Flour
+- 1 Cup Flour
 
 ## Instructions
 

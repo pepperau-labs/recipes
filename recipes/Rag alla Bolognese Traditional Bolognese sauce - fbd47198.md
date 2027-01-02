@@ -21,14 +21,14 @@ Servings: 4
 
 ## Instructions
 
-1. ° In a heavy non-stick 10-inch (24-26cm) casserole (aluminium or enamelled cast-iron (Dutch oven) or terracotta saucepans can be used), melt the ground or chopped pancetta with olive oil.
-2. ° Using a chef's or chopping knife, finely chop the onion, celery, and carrot (do not use a food processor); add the vegetables to the oil and pancetta and cook over low heat, stirring constantly with a wooden spoon until softened but not browned.
-3. ° Raise the heat to medium and add the meat, break it up, then cook for about ten minutes, always stirring, until it sizzles and browns.
-4. ° Add the wine; cook over medium heat until it has completely evaporated.
-5. ° Add the tomato paste and purée.
-6. ° Mix well; add a cup of boiling stock (or water) and simmer, covered, for about 2 hours (or 3 depending on preference and type of meat), adding hot broth (or water) as needed.
-7. ° Add any milk (traditionally used) half way through the cooking; allow to evaporate completely.
-8. ° Season with salt and pepper before serving. When ready the sauce will be a rich maroon hue, thick and glossy.
+1. In a heavy non-stick 10-inch (24-26cm) casserole (aluminium or enamelled cast-iron (Dutch oven) or terracotta saucepans can be used), melt the ground or chopped pancetta with olive oil.
+2. Using a chef's or chopping knife, finely chop the onion, celery, and carrot (do not use a food processor); add the vegetables to the oil and pancetta and cook over low heat, stirring constantly with a wooden spoon until softened but not browned.
+3. Raise the heat to medium and add the meat, break it up, then cook for about ten minutes, always stirring, until it sizzles and browns.
+4. Add the wine; cook over medium heat until it has completely evaporated.
+5. Add the tomato paste and purée.
+6. Mix well; add a cup of boiling stock (or water) and simmer, covered, for about 2 hours (or 3 depending on preference and type of meat), adding hot broth (or water) as needed.
+7. Add any milk (traditionally used) half way through the cooking; allow to evaporate completely.
+8. Season with salt and pepper before serving. When ready the sauce will be a rich maroon hue, thick and glossy.
 
 ## Notes
 

@@ -10,7 +10,7 @@ Servings: 4
 - 2 garlic cloves
 - 25 gram parsley
 - 1 teaspoon fennel seed
-- 3 400 gram cans cooked butter beans
+- 3 cans cooked butter beans (400 g each)
 - 1 vegetable stock cube
 - 1 tablespoon dijon mustard
 - 1 lemon
